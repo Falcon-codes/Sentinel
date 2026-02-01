@@ -1,0 +1,34 @@
+{
+  "reviews": [
+    {
+      "reviewId": "gp_1",
+      "reviewer": {
+        "displayName": "Chinedu Okafor"
+      },
+      "starRating": "ONE",
+      "comment": "This app is useless. I tried to transfer money 5 times, it failed but debited me. Fraud!",
+      "createTime": "2023-10-25T10:30:00.000Z",
+      "name": "accounts/123/locations/456/reviews/gp_1"
+    },
+    {
+      "reviewId": "gp_2",
+      "reviewer": {
+        "displayName": "Sarah Johnson"
+      },
+      "starRating": "FIVE",
+      "comment": "Best service ever! The customer support really helped me sort out my subscription. Kudos.",
+      "createTime": "2023-10-26T14:15:00.000Z",
+      "name": "accounts/123/locations/456/reviews/gp_2"
+    },
+    {
+        "reviewId": "gp_3",
+        "reviewer": {
+          "displayName": "Emeka Blue"
+        },
+        "starRating": "TWO",
+        "comment": "Why is the network always down? Fix up abeg.",
+        "createTime": "2023-10-27T09:00:00.000Z",
+        "name": "accounts/123/locations/456/reviews/gp_3"
+      }
+  ]
+}

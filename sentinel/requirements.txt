@@ -1,0 +1,8 @@
+pandas
+textblob
+rich
+faker
+scikit-learn
+nltk
+python-telegram-bot
+nest_asyncio
